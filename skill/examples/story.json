@@ -1,0 +1,9 @@
+{"duration":8,"fps":30,"width":1920,"height":1080,
+ "characters":{"rafi":{"age":"child","gender":"male","top":"#f2b134","bottom":"#274690"},
+  "dada":{"age":"elder","gender":"male","outfit":"panjabi","top":"#f4f1e8","hair":"cap","beard":true,"glasses":true},
+  "mim":{"age":"adult","gender":"female","outfit":"saree","top":"#b0235f","hair":"bun"}},
+ "scenes":[
+  {"start":0,"end":3,"set":"village","camera":"medium","shade":"left","texts":[{"text":"দাদার গল্প","x":0.2,"y":0.35,"size":120,"color":"#ffd35c"}],
+   "actors":[{"id":"dada","x":1.2,"pose":"talk","talk":[[0,3]]},{"id":"rafi","x":3,"from":7,"pose":"wave"}]},
+  {"start":3,"end":6,"set":"classroom","camera":"medium","actors":[{"id":"mim","x":-1.8,"pose":"point","talk":[[3,6]]},{"id":"rafi","x":1.4,"pose":"think","mood":"surprised"}]},
+  {"start":6,"end":8,"set":"street","camera":"close","actors":[{"id":"rafi","x":-0.9,"pose":"cheer"},{"id":"dada","x":1,"pose":"idle","mood":"sad"}]}]}
