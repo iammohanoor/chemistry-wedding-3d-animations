@@ -1,7 +1,7 @@
 # Chemistry Wedding — Glucose (C₆H₁₂O₆)
 
 A 30-second 3D-style animated short that explains the glucose molecule
-through a Bengali wedding story: 6 carbon grooms, 12 hydrogen and
+through a Bengali wedding story: 6 carbon grooms, 12 hydrogen brides and
 6 oxygen characters join together to form C₆H₁₂O₆.
 
 ![Glucose chemistry wedding poster](poster.jpg)
@@ -32,6 +32,8 @@ through a Bengali wedding story: 6 carbon grooms, 12 hydrogen and
 | `glucose-chemistry-wedding.mp4` | Final video (720p, web version) |
 | `poster.jpg` | Poster frame |
 | `prompt.md` | The scene-by-scene prompt used to build it |
+| `story-3d-animator.skill` | The Claude skill that renders this animation from code (three.js) |
+| `skill/` | Skill source code — engine, renderer and example story |
 | `README.md` | This file |
 
 ## Tools
